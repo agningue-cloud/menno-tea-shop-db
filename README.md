@@ -4,7 +4,7 @@ A normalized MySQL database for a tea shop's online store, with sample data, rep
 
 ## ER diagram
 
-![ER diagram](docs/er-diagram.png)
+![ER diagram](er-diagram.png)
 
 ## What's inside
 
